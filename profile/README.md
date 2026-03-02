@@ -173,7 +173,7 @@ npm run start:dev
         <img src="https://github.com/hankhongg.png" width="100px;" alt="Han Khong"/><br />
         <sub><b>Không Huỳnh Ngọc Hân</b></sub>
       </a><br />
-      <sub>Backend Developer & DevOps</sub>
+      <sub>Backend Developer</sub>
     </td>
     <td align="center">
       <a href="https://github.com/viLam11">
