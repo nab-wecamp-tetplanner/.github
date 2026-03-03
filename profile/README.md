@@ -17,7 +17,7 @@
 
 A full-stack web application for planning Vietnamese Lunar New Year (Tet) celebrations. Create Tet plans, organize tasks across timeline phases, track budgets with multi-currency support, manage shopping lists, collaborate with family members, and get AI-powered planning assistance — all with a beautiful, gamified user experience.
 
-**Live Demo**: [Coming Soon]  
+**Live Demo**: [Google Drive](https://drive.google.com/file/d/1m6u1vfS1y1r-rhzpsilOf62WAUztFgOd/view?usp=sharing)  
 **Frontend Repo**: [tetplanner-fe](./tetplanner-fe)  
 **Backend Repo**: [tetplanner-be](./tetplanner-be)
 
